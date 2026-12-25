@@ -1,0 +1,12 @@
+{
+  "appId": "com.civnote.app",
+  "appName": "CivNote",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#F3F7FC"
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

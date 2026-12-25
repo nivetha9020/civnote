@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CivNote</string>
+    <string name="title_activity_main">CivNote</string>
+    <string name="package_name">com.civnote.app</string>
+    <string name="custom_url_scheme">com.civnote.app</string>
+</resources>
