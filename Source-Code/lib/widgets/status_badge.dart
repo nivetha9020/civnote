@@ -1,3 +1,4 @@
+/// Pill badge displaying the status of a civic entry.
 import 'package:material_ui/material_ui.dart';
 
 import '../models/civic_entry.dart';
