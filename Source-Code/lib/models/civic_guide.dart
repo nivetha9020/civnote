@@ -1,3 +1,4 @@
+/// Data model representing a civic participation guide topic.
 class CivicGuide {
   const CivicGuide({
     required this.id,
