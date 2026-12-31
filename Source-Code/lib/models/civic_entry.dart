@@ -1,3 +1,4 @@
+/// Data model representing a saved civic discovery entry.
 enum CivicStatus { open, inProgress, resolved, closed }
 
 class CivicEntry {
