@@ -1,0 +1,63 @@
+name: Build & Release Civnote APK
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+
+      - name: Install dependencies
+        working-directory: Source-Code
+        run: flutter pub get
+
+      - name: Analyze project
+        working-directory: Source-Code
+        run: flutter analyze
+
+      - name: Run unit tests
+        working-directory: Source-Code
+        run: flutter test test/date_helpers_and_grouping_test.dart
+
+      - name: Build release APK
+        working-directory: Source-Code
+        run: flutter build apk --release
+
+      - name: Rename APK
+        run: |
+          mkdir -p apk
+          cp Source-Code/build/app/outputs/flutter-apk/app-release.apk apk/Civnote-1.0.0.apk
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Civnote-1.0.0
+          path: apk/Civnote-1.0.0.apk
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.0
+          name: Civnote 1.0.0
+          files: apk/Civnote-1.0.0.apk
+          generate_release_notes: true
