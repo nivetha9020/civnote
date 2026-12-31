@@ -41,3 +41,6 @@ main.dart (Portrait lock, runApp)
 State & Persistence:
   AppState (ChangeNotifier) ◄──► StorageService (SharedPreferences JSON)
 ```
+
+---
+*Built with Flutter and GitHub Actions (Application ID: 499).*
