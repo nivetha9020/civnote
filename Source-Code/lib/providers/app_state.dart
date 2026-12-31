@@ -1,3 +1,4 @@
+/// Application state controller managing discoveries and filters.
 import 'package:flutter/foundation.dart';
 
 import '../core/sample_entries.dart';
