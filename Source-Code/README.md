@@ -8,6 +8,18 @@
 - **Android Package (`applicationId`):** `com.example.rainwater_calculator` (configured in `android/app/build.gradle.kts`).
 
 ## 3. Application Features
+
+### Key Features
+- **Interactive Civic Guide Library** — Browse 6 step-by-step civic participation guides with requirements, examples, and official references.
+- **Quick Reference Checklists** — Expandable checklists with live step-completion tracking for each guide.
+- **Smart Search & Category Filtering** — Instantly filter guides and saved entries by keyword or category chip.
+- **Bookmark & Save Anywhere** — Toggle bookmarks directly on guide cards, the detail screen, and your saved collection.
+- **Grouped Participation Journal** — Entries automatically organized into *Due Today*, *Upcoming*, and *Completed / Reviewed* sorted by earliest follow-up date.
+- **Add, Edit & Delete Discoveries** — Full CRUD form with validation, status tracking, and follow-up date picker (defaults to tomorrow, blocks past dates for new entries).
+- **Offline Local Storage** — Automatic JSON persistence via `SharedPreferences` with inline error handling.
+- **Web APK Download Button** — Web-only download trigger for `/Civnote-1.0.0.apk` powered by conditional `dart:html` imports.
+
+### Detailed Breakdown
 - **Civic Navy/Teal Material 3 Theme** with light/dark modes and semantic status colors (`success`, `warning`, `error`, `info`).
 - **6 Civic Participation Guide Topics**: Voter Registration, Town Halls, Public Comments, RTI / Public Records, Local Council Meetings, and Community Volunteering — each with summary, requirements, step-by-step guidance, illustrative examples, and references.
 - **Guide Discovery & Quick Reference**: Search bar, category filter chips, detailed guide view, bookmark/save toggles, and an expandable quick-reference checklist (`GuideSummaryScreen`).
