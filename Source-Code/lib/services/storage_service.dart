@@ -1,3 +1,4 @@
+/// JSON persistence service backed by SharedPreferences.
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
