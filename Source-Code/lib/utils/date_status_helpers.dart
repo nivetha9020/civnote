@@ -1,3 +1,4 @@
+/// Date comparison, formatting, and status color helpers.
 import 'package:material_ui/material_ui.dart';
 
 import '../models/civic_entry.dart';
