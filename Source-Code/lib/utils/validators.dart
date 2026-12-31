@@ -1,3 +1,4 @@
+/// Form validation helpers for civic discovery entries.
 import 'date_status_helpers.dart';
 
 abstract final class CivicValidators {
