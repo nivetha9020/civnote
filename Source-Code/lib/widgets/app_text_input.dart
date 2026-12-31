@@ -1,3 +1,4 @@
+/// Reusable outlined text form field component.
 import 'package:material_ui/material_ui.dart';
 
 class AppTextInput extends StatelessWidget {
