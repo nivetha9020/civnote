@@ -1,3 +1,4 @@
+/// Civic navy and teal Material 3 theme definitions for Civnote.
 import 'package:material_ui/material_ui.dart';
 
 abstract final class AppTheme {
