@@ -1,3 +1,4 @@
+/// Reusable 44px button component with primary and secondary styles.
 import 'package:material_ui/material_ui.dart';
 
 class AppButton extends StatelessWidget {
